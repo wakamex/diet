@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:51:53Z",
+  "updated": "2026-12-08T23:59:48Z",
   "prices": [
     {
       "product_id": "0001111089875",
@@ -89,7 +89,7 @@
       "product_id": "0007152401215",
       "location_id": "01400513",
       "regular": 1.69,
-      "promo": 1.49,
+      "promo": 1.39,
       "fetched_at": "2026-12-08"
     },
     {
@@ -236,7 +236,7 @@
       "product_id": "0001111097971",
       "location_id": "01400513",
       "regular": 6.79,
-      "promo": null,
+      "promo": 5.79,
       "fetched_at": "2026-12-08"
     },
     {
@@ -404,7 +404,7 @@
       "product_id": "0001111085607",
       "location_id": "01400513",
       "regular": 3.29,
-      "promo": null,
+      "promo": 3.0,
       "fetched_at": "2026-12-08"
     },
     {
@@ -992,7 +992,7 @@
       "product_id": "0007152401215",
       "location_id": "03400017",
       "regular": 1.79,
-      "promo": 1.59,
+      "promo": 1.49,
       "fetched_at": "2026-12-08"
     },
     {
@@ -1139,7 +1139,7 @@
       "product_id": "0020799300000",
       "location_id": "03400017",
       "regular": 2.69,
-      "promo": 0.99,
+      "promo": 1.99,
       "fetched_at": "2026-12-08"
     },
     {
@@ -1593,7 +1593,7 @@
     {
       "product_id": "10294413",
       "location_id": "walmart-national",
-      "regular": 6.95,
+      "regular": 7.4,
       "promo": null,
       "fetched_at": "2026-12-08"
     },
@@ -1929,14 +1929,14 @@
     {
       "product_id": "140139691",
       "location_id": "walmart-national",
-      "regular": 7.95,
+      "regular": 8.62,
       "promo": null,
       "fetched_at": "2026-12-08"
     },
     {
       "product_id": "140139691",
       "location_id": "3478",
-      "regular": 7.95,
+      "regular": 8.62,
       "promo": null,
       "fetched_at": "2026-12-08"
     },
@@ -2188,7 +2188,7 @@
     {
       "product_id": "20925296",
       "location_id": "3478",
-      "regular": 2.86,
+      "regular": 3.58,
       "promo": null,
       "fetched_at": "2026-12-08"
     },
@@ -2335,14 +2335,14 @@
     {
       "product_id": "13439653",
       "location_id": "walmart-national",
-      "regular": 16.0,
+      "regular": 16.5,
       "promo": null,
       "fetched_at": "2026-12-08"
     },
     {
       "product_id": "13439653",
       "location_id": "3478",
-      "regular": 16.0,
+      "regular": 16.5,
       "promo": null,
       "fetched_at": "2026-12-08"
     },
@@ -2580,7 +2580,7 @@
       "price_basis": "package",
       "package": "2 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/rice/long-grain-white-rice/p/059749902403",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2594,7 +2594,7 @@
       "price_basis": "package",
       "package": "1 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/cereals-spreads-syrups/oatmeal-hot-cereals/large-oats/p/055577101018",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2608,21 +2608,21 @@
       "price_basis": "package",
       "package": "675 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/bread-bakery-products/packaged-bread/whole-wheat-grain/whole-wheat-sandwich-bread/p/059749916387",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
     {
       "product_id": "059749893084",
       "location_id": "metro-reference",
-      "regular": 2.49,
+      "regular": 2.0,
       "promo": null,
       "currency": "CAD",
       "price_scope": "reference",
       "price_basis": "package",
       "package": "900 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/herbs-spices-sauces/package-sauces-seasonings/fettuccine-pasta/p/059749893084",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2636,7 +2636,7 @@
       "price_basis": "package",
       "package": "2.5 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/flour-baking-essentials/all-purpose-flour/p/059749892582",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2650,7 +2650,7 @@
       "price_basis": "package",
       "package": "2.2 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/rice/wholegrain-brown-rice/p/058496464684",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2664,7 +2664,7 @@
       "price_basis": "package",
       "package": "907 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/quinoa-specialty-grains/pearl-barley/p/062356505578",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2678,7 +2678,7 @@
       "price_basis": "package",
       "package": "340 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/cereals-spreads-syrups/oatmeal-hot-cereals/toasted-wheat-germ/p/818158012505",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2692,7 +2692,7 @@
       "price_basis": "package",
       "package": "454 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/flour-baking-essentials/corn-starch/p/059749887199",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2706,7 +2706,21 @@
       "price_basis": "package",
       "package": "570 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/cereals-spreads-syrups/family-cereals/oats-cereal/p/065633134652",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
+      "fetched_at": "2026-12-08",
+      "stale": false
+    },
+    {
+      "product_id": "062356507299",
+      "location_id": "metro-reference",
+      "regular": 5.49,
+      "promo": 3.49,
+      "currency": "CAD",
+      "price_scope": "reference",
+      "price_basis": "package",
+      "package": "907 g",
+      "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/dried-beans/large-green-lentils/p/062356507299",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2720,7 +2734,7 @@
       "price_basis": "package",
       "package": "540 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/beans-legumes/chickpeas/p/059749998543",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2734,7 +2748,7 @@
       "price_basis": "package",
       "package": "907 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/dried-beans/black-turtle-beans/p/062356506513",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2748,7 +2762,7 @@
       "price_basis": "package",
       "package": "540 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/beans-legumes/black-beans/p/059749998574",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2762,7 +2776,7 @@
       "price_basis": "package",
       "package": "540 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/beans-legumes/pinto-beans/p/059749998536",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2776,7 +2790,7 @@
       "price_basis": "package",
       "package": "540 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/salty-snacks/pretzels-cheese-puffs-mixes/dark-red-kidney-beans/p/059749929981",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2790,7 +2804,7 @@
       "price_basis": "package",
       "package": "900 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/dried-beans/dried-yellow-split-peas/p/059072054046",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:54:00Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2804,7 +2818,7 @@
       "price_basis": "package",
       "package": "500 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/blends-edamame/frozen-shelled-soybeans/p/062356545116",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2818,7 +2832,7 @@
       "price_basis": "package",
       "package": "1 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/cereals-spreads-syrups/nut-seed-butters/smooth-peanut-butter/p/059749894449",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2832,7 +2846,7 @@
       "price_basis": "package",
       "package": "453 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/fruit-seeds-nuts/whole-ground-flaxseed-meal/p/039978333308",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2846,7 +2860,7 @@
       "price_basis": "package",
       "package": "300 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/organic-groceries/pantry/organic-nuts-seeds-dried-fruits/whole-black-chia-seeds/p/059749979443",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2860,7 +2874,7 @@
       "price_basis": "package",
       "package": "4 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/dairy-eggs/milk-cream-butter/1-skim-milk/1-milk/p/068200010243",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2874,7 +2888,7 @@
       "price_basis": "package",
       "package": "750 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/dairy-eggs/yogurt/yogurt-tubs/0-plain-greek-yogurt/p/059749984225",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2888,7 +2902,7 @@
       "price_basis": "package",
       "package": "400 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/dairy-eggs/packaged-cheese/cheese-blocks/old-cheddar-cheese/p/059749969468",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2902,7 +2916,7 @@
       "price_basis": "package",
       "package": "500 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/canned-powdered-milk/instant-skim-milk-powder/p/059749977951",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2916,7 +2930,7 @@
       "price_basis": "package",
       "package": "18 un",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/dairy-eggs/eggs/whole-eggs/large-eggs/p/059749896078",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2930,7 +2944,7 @@
       "price_basis": "storefront_unit_price",
       "package": "5 breasts per tray",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/meat-poultry/chicken-turkey/breasts/boneless-and-skinless-chicken-breasts/p/206022",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2944,7 +2958,7 @@
       "price_basis": "storefront_unit_price",
       "package": "3 to 5 per tray",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/meat-poultry/chicken-turkey/legs-drumsticks-wings/back-attached-chicken-legs-quarters/p/245111",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2958,7 +2972,7 @@
       "price_basis": "storefront_unit_price",
       "package": "A tray contains on average 450 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/meat-poultry/beef-veal/ground/medium-ground-beef/p/201021",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2972,7 +2986,7 @@
       "price_basis": "storefront_unit_price",
       "package": null,
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/meat-poultry/pork/ribs-roasts/pork-shoulder-picnic-roast/p/203003",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -2986,7 +3000,7 @@
       "price_basis": "package",
       "package": "170 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/fish-seafood/flaked-light-tuna-in-water/p/059749931915",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3000,7 +3014,7 @@
       "price_basis": "package",
       "package": "106 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/fish-seafood/boneless-sardine-fillets-in-olive-oil/p/061362460079",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3014,7 +3028,7 @@
       "price_basis": "package",
       "package": "213 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/fish-seafood/wild-red-pacific-sockeye-salmon/p/061362401003",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3028,7 +3042,7 @@
       "price_basis": "package",
       "package": "142 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/fish-seafood/whole-yellow-baby-clams-in-water/p/061362442006",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3042,7 +3056,7 @@
       "price_basis": "package",
       "package": "1.25 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/vegetables/frozen-broccoli-florets/p/059749974721",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3056,7 +3070,7 @@
       "price_basis": "package",
       "package": "500 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/vegetables/frozen-chopped-spinach/p/059749973335",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3070,7 +3084,7 @@
       "price_basis": "package",
       "package": "398 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/vegetables/sliced-carrots/p/059749887465",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3084,7 +3098,7 @@
       "price_basis": "storefront_unit_price",
       "package": null,
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/vegetables/broccoli-cauliflower-cabbage/green-cabbage/p/4069",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3098,7 +3112,7 @@
       "price_basis": "package",
       "package": "540 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/vegetables/whole-white-potatoes/p/059749887700",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3112,7 +3126,7 @@
       "price_basis": "package",
       "package": "796 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/tomatoes-paste/diced-tomatoes/p/059749893435",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3126,7 +3140,7 @@
       "price_basis": "package",
       "package": "600 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/fruit/frozen-banana-slices/p/059749992183",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3140,7 +3154,7 @@
       "price_basis": "package",
       "package": "600 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/fruit/frozen-summertime-blend-mixed-fruit/p/059749875950",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3154,7 +3168,7 @@
       "price_basis": "package",
       "package": "960 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/beverages/juices-drinks/shelf-juices-drinks/orange-juice/p/067311018339",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3168,7 +3182,7 @@
       "price_basis": "package",
       "package": "750 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/nuts-seeds-fruit/dried-fruit/natural-california-raisins/p/041143029435",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3182,7 +3196,7 @@
       "price_basis": "package",
       "package": "1.89 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/dairy-eggs/milk-cream-butter/lactose-free-non-dairy-milk/organic-fortified-soy-beverage/p/025293600713",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3196,7 +3210,7 @@
       "price_basis": "package",
       "package": "1.75 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/beverages/soy-rice-nut-beverages/nut-seed-milk/unsweetened-original-flavour-organic-almond-beverage/p/626027087819",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3210,7 +3224,7 @@
       "price_basis": "package",
       "package": "1.75 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/beverages/soy-rice-nut-beverages/nut-seed-milk/gluten-free-original-oat-beverage/p/626027811025",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3224,7 +3238,7 @@
       "price_basis": "package",
       "package": "1 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/oils-vinegars/olive-oil/extra-virgin-olive-oil/p/059749917667",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3238,7 +3252,7 @@
       "price_basis": "package",
       "package": "3 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/oils-vinegars/vegetable-oil/vegetable-oil/p/059749888806",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3252,7 +3266,7 @@
       "price_basis": "package",
       "package": "3 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/oils-vinegars/vegetable-oil/canola-oil/p/059749888769",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3266,7 +3280,7 @@
       "price_basis": "package",
       "package": "354 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/canned-powdered-milk/evaporated-milk/p/059749948111",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3280,7 +3294,7 @@
       "price_basis": "package",
       "package": "454 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/shortening-fats/pure-lard/p/063100199043",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3294,7 +3308,7 @@
       "price_basis": "package",
       "package": "675 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/cereals-spreads-syrups/honey-syrup/fancy-molasses/p/068932401234",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3308,7 +3322,7 @@
       "price_basis": "package",
       "package": "341 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/vegetables/whole-kernel-corn/p/059749887564",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3322,7 +3336,7 @@
       "price_basis": "package",
       "package": "200 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/nuts-seeds-fruit/nuts-seeds/roasted-pistachios/p/059749979078",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3336,7 +3350,7 @@
       "price_basis": "package",
       "package": "398 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/sweet-snacks-candy/chewy-bars-fruit-snacks/pitted-black-olives/p/059749897921",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3350,7 +3364,7 @@
       "price_basis": "package",
       "package": "1 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/nuts-seeds-fruit/nuts-seeds/whole-almonds/p/059749963237",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3364,7 +3378,7 @@
       "price_basis": "package",
       "package": "750 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/salty-snacks/nuts-seeds-jerky/halves-and-pieces-of-walnuts/p/059749963251",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3378,7 +3392,7 @@
       "price_basis": "package",
       "package": "350 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/nuts-seeds-fruit/nuts-seeds/pecan-halves/p/059749979122",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3392,7 +3406,7 @@
       "price_basis": "package",
       "package": "125 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/nuts-seeds-fruit/nuts-seeds/pine-nuts/p/059749964531",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3406,7 +3420,7 @@
       "price_basis": "package",
       "package": "1 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/flour-baking-essentials/self-raising-cake-and-pastry-flour/p/059000014845",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3420,7 +3434,7 @@
       "price_basis": "package",
       "package": "1.8 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/flour-baking-essentials/instant-corn-masa-flour/p/037297914475",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3434,7 +3448,7 @@
       "price_basis": "package",
       "package": "1 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/snacks/sweet-snacks-candy/chewy-bars-fruit-snacks/popcorn-kernels/p/059749881036",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3448,7 +3462,7 @@
       "price_basis": "package",
       "package": "900 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/dried-beans/white-navy-beans/p/059072054084",
-      "observed_at": "2026-12-08T02:46:22Z",
+      "observed_at": "2026-12-08T23:54:04Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3462,7 +3476,7 @@
       "price_basis": "package",
       "package": "750 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/cereals-spreads-syrups/nut-seed-butters/natural-smooth-peanut-butter/p/068100084665",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3476,7 +3490,7 @@
       "price_basis": "package",
       "package": "2 kg",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/baking-ingredients/sugar-sweeteners/special-fine-granulated-sugar/p/062847210233",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3490,7 +3504,7 @@
       "price_basis": "package",
       "package": "156 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/tomatoes-paste/tomato-paste/p/067800000302",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3504,7 +3518,7 @@
       "price_basis": "package",
       "package": "2 lb",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/vegetables/onions-leeks/yellow-onions/p/059749900133",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3518,7 +3532,7 @@
       "price_basis": "package",
       "package": "2 lb",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/vegetables/potatoes-carrots-celery/bag-of-carrots/p/059749854368",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3532,7 +3546,7 @@
       "price_basis": "package",
       "package": "5 lb",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/vegetables/potatoes-carrots-celery/russet-potatoes/p/059749911153",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3546,7 +3560,7 @@
       "price_basis": "storefront_unit_price",
       "package": "1 un",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/fruits/bananas-plantains/banana/p/4011",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3560,7 +3574,7 @@
       "price_basis": "package",
       "package": "3 lb",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/fruits/citrus-fruits/navel-oranges/p/033383119427",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3574,7 +3588,7 @@
       "price_basis": "package",
       "package": "3 lb",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/fruits-vegetables/fruits/apples-pears/bag-of-apples/p/033383007410",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3588,7 +3602,7 @@
       "price_basis": "package",
       "package": "500 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/vegetables/frozen-cut-broccoli/p/190569141730",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3602,7 +3616,7 @@
       "price_basis": "package",
       "package": "450 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/frozen/fruit-vegetables/blends-edamame/frozen-broccoli-florets/p/059749995092",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3616,7 +3630,7 @@
       "price_basis": "package",
       "package": "907 g",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/dried-beans/chick-peas/p/062356505561",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3630,7 +3644,7 @@
       "price_basis": "package",
       "package": "1.75 L",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/organic-groceries/beverages/organic-milk-alternatives/gluten-free-unsweetened-original-oat-beverage/p/626027841022",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3644,7 +3658,7 @@
       "price_basis": "package",
       "package": "540 mL",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/canned-jarred/beans-legumes/white-kidney-beans/p/059749929974",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3658,7 +3672,7 @@
       "price_basis": "package",
       "package": "80 un - time-release caplets",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pharmacy/vitamins-supplements-dietary-products/single-vitamins-minerals/b-12-vitamin/p/064642028235",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3672,7 +3686,21 @@
       "price_basis": "package",
       "package": "240 un",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pharmacy/vitamins-supplements-dietary-products/single-vitamins-minerals/vitamin-d-1-000-iu/p/064642052544",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
+      "fetched_at": "2026-12-08",
+      "stale": false
+    },
+    {
+      "product_id": "064642098900",
+      "location_id": "metro-reference",
+      "regular": 24.99,
+      "promo": null,
+      "currency": "CAD",
+      "price_scope": "reference",
+      "price_basis": "package",
+      "package": "115 un",
+      "source_url": "https://www.metro.ca/en/online-grocery/aisles/pharmacy/vitamins-supplements-dietary-products/adult-multivitamins/complete-multivitamins-for-men/p/064642098900",
+      "observed_at": "2026-12-08T23:54:04Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3686,7 +3714,7 @@
       "price_basis": "package",
       "package": "200 un",
       "source_url": "https://www.metro.ca/en/online-grocery/aisles/pharmacy/vitamins-supplements-dietary-products/single-vitamins-minerals/calcium-magnesium-and-vitamin-d/p/064642026743",
-      "observed_at": "2026-12-08T02:46:14Z",
+      "observed_at": "2026-12-08T23:53:55Z",
       "fetched_at": "2026-12-08",
       "stale": false
     },
@@ -3703,7 +3731,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20629679_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:23Z",
+      "observed_at": "2026-12-08T23:54:06Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3725,7 +3753,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20629153_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:24Z",
+      "observed_at": "2026-12-08T23:54:07Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3747,7 +3775,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20629494_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:25Z",
+      "observed_at": "2026-12-08T23:54:07Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3769,7 +3797,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20629219_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:25Z",
+      "observed_at": "2026-12-08T23:54:08Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3791,7 +3819,7 @@
       "package": "500 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21096445_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:26Z",
+      "observed_at": "2026-12-08T23:54:09Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3813,7 +3841,7 @@
       "package": "3 L",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20103390_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:27Z",
+      "observed_at": "2026-12-08T23:54:10Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3835,7 +3863,7 @@
       "package": "1 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20296985001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:28Z",
+      "observed_at": "2026-12-08T23:54:11Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3857,7 +3885,7 @@
       "package": "1.75 L",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21037796_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:28Z",
+      "observed_at": "2026-12-08T23:54:12Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3879,7 +3907,7 @@
       "package": "570 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21103499_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:29Z",
+      "observed_at": "2026-12-08T23:54:12Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3901,7 +3929,29 @@
       "package": "960 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20336722005_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:30Z",
+      "observed_at": "2026-12-08T23:54:13Z",
+      "fetched_at": "2026-12-08",
+      "stale": false,
+      "banner": "superstore",
+      "store_id": "1033",
+      "reference_store_name": "Real Canadian Superstore \u2014 Dufferin & Steeles",
+      "reference_store_address": "51 Gerry Fitzgerald Dr, Toronto, ON M3J 3N4",
+      "reference_store_basis": "PC Express storefront defaultStoreId/masterStoreId"
+    },
+    {
+      "product_id": "20602161_EA",
+      "location_id": "1033",
+      "regular": 3.89,
+      "promo": null,
+      "currency": "CAD",
+      "price_scope": "reference",
+      "channel": "pickup",
+      "price_kind": "effective",
+      "price_basis": "package",
+      "package": "2 kg",
+      "source_url": "https://www.realcanadiansuperstore.ca/en/p/20602161_EA",
+      "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
+      "observed_at": "2026-12-08T23:54:14Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3923,7 +3973,7 @@
       "package": "3 lb",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20811994001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:31Z",
+      "observed_at": "2026-12-08T23:54:15Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3945,7 +3995,7 @@
       "package": "3 lb",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20600927001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:32Z",
+      "observed_at": "2026-12-08T23:54:15Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3967,7 +4017,7 @@
       "package": "5 lb",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20616206001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:32Z",
+      "observed_at": "2026-12-08T23:54:16Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -3989,7 +4039,7 @@
       "package": "3 lb",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20162945001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:33Z",
+      "observed_at": "2026-12-08T23:54:17Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4011,7 +4061,7 @@
       "package": "4 lb",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20767998001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:33Z",
+      "observed_at": "2026-12-08T23:54:18Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4033,7 +4083,7 @@
       "package": "500 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21022373_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:34Z",
+      "observed_at": "2026-12-08T23:54:18Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4055,7 +4105,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21173924_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:35Z",
+      "observed_at": "2026-12-08T23:54:19Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4077,7 +4127,7 @@
       "package": "1.75 L",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21517729_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:35Z",
+      "observed_at": "2026-12-08T23:54:20Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4099,7 +4149,7 @@
       "package": "2.25 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20923840_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:36Z",
+      "observed_at": "2026-12-08T23:54:20Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4121,7 +4171,7 @@
       "package": "375 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20744485_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:37Z",
+      "observed_at": "2026-12-08T23:54:21Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4143,7 +4193,7 @@
       "package": "450 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20744484_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:37Z",
+      "observed_at": "2026-12-08T23:54:22Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4165,7 +4215,7 @@
       "package": "4 L",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20047439_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:38Z",
+      "observed_at": "2026-12-08T23:54:23Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4187,7 +4237,7 @@
       "package": "1.75 L",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21586376_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:39Z",
+      "observed_at": "2026-12-08T23:54:23Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4209,7 +4259,7 @@
       "package": "1 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21518400_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:39Z",
+      "observed_at": "2026-12-08T23:54:24Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4231,7 +4281,7 @@
       "package": "700 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20975873_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:40Z",
+      "observed_at": "2026-12-08T23:54:25Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4253,7 +4303,7 @@
       "package": "18 un",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20814294001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:41Z",
+      "observed_at": "2026-12-08T23:54:26Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4275,7 +4325,7 @@
       "package": "750 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20648048_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:41Z",
+      "observed_at": "2026-12-08T23:54:27Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4297,7 +4347,7 @@
       "package": "907 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20772841_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:42Z",
+      "observed_at": "2026-12-08T23:54:27Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4319,7 +4369,7 @@
       "package": "1 bunch, average 1.15 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20175355001_KG",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:43Z",
+      "observed_at": "2026-12-08T23:54:28Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4341,7 +4391,7 @@
       "package": "2 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21378036_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:43Z",
+      "observed_at": "2026-12-08T23:54:29Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4363,7 +4413,7 @@
       "package": "675 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21509877_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:44Z",
+      "observed_at": "2026-12-08T23:54:30Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4385,7 +4435,7 @@
       "package": "905 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20175129_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:44Z",
+      "observed_at": "2026-12-08T23:54:30Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4407,7 +4457,7 @@
       "package": "454 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20845786_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:45Z",
+      "observed_at": "2026-12-08T23:54:31Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4429,7 +4479,7 @@
       "package": "425 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21128309_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:46Z",
+      "observed_at": "2026-12-08T23:54:32Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4451,7 +4501,7 @@
       "package": "200 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20985771_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:46Z",
+      "observed_at": "2026-12-08T23:54:32Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4473,7 +4523,7 @@
       "package": "300 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21520009_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:47Z",
+      "observed_at": "2026-12-08T23:54:33Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4495,7 +4545,7 @@
       "package": "1 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21291313_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:48Z",
+      "observed_at": "2026-12-08T23:54:34Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4517,7 +4567,7 @@
       "package": "907 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21404746_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:48Z",
+      "observed_at": "2026-12-08T23:54:35Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4539,7 +4589,7 @@
       "package": "907 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20314160_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:49Z",
+      "observed_at": "2026-12-08T23:54:35Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4561,7 +4611,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20305136001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:50Z",
+      "observed_at": "2026-12-08T23:54:36Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4583,7 +4633,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21214477_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:50Z",
+      "observed_at": "2026-12-08T23:54:37Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4605,7 +4655,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20300629_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:51Z",
+      "observed_at": "2026-12-08T23:54:38Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4627,7 +4677,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21214570_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:52Z",
+      "observed_at": "2026-12-08T23:54:38Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4649,7 +4699,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20318942_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:52Z",
+      "observed_at": "2026-12-08T23:54:39Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4671,7 +4721,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20007312_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:53Z",
+      "observed_at": "2026-12-08T23:54:40Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4693,7 +4743,7 @@
       "package": "540 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21214488_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:54Z",
+      "observed_at": "2026-12-08T23:54:41Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4715,7 +4765,7 @@
       "package": "796 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20600787_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:54Z",
+      "observed_at": "2026-12-08T23:54:41Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4737,7 +4787,7 @@
       "package": "369 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20056697_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:55Z",
+      "observed_at": "2026-12-08T23:54:42Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4759,7 +4809,7 @@
       "package": "454 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21741871_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:56Z",
+      "observed_at": "2026-12-08T23:54:44Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4781,7 +4831,7 @@
       "package": "1 head, average 1.68 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20793034001_KG",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:57Z",
+      "observed_at": "2026-12-08T23:54:44Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4803,7 +4853,7 @@
       "package": "2 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20069589_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:58Z",
+      "observed_at": "2026-12-08T23:54:45Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4825,7 +4875,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20315613002_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:58Z",
+      "observed_at": "2026-12-08T23:54:46Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4847,7 +4897,7 @@
       "package": "450 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20630492_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:46:59Z",
+      "observed_at": "2026-12-08T23:54:47Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4869,7 +4919,7 @@
       "package": "2.5 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20013256_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:00Z",
+      "observed_at": "2026-12-08T23:54:48Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4891,7 +4941,7 @@
       "package": "454 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21474765_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:00Z",
+      "observed_at": "2026-12-08T23:54:48Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4913,7 +4963,7 @@
       "package": "3 L",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20028656_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:01Z",
+      "observed_at": "2026-12-08T23:54:49Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4935,7 +4985,7 @@
       "package": "750 mL",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20047715_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:02Z",
+      "observed_at": "2026-12-08T23:54:50Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4957,7 +5007,7 @@
       "package": "675 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20664416_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:03Z",
+      "observed_at": "2026-12-08T23:54:50Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -4979,7 +5029,7 @@
       "package": "170 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20521648_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:03Z",
+      "observed_at": "2026-12-08T23:54:51Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5001,7 +5051,7 @@
       "package": "213 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21314811_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:04Z",
+      "observed_at": "2026-12-08T23:54:52Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5023,7 +5073,7 @@
       "package": "900 g",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21675509_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:05Z",
+      "observed_at": "2026-12-08T23:54:53Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5045,7 +5095,7 @@
       "package": "1 pack, average 1.33 kg",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20153925_KG",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:06Z",
+      "observed_at": "2026-12-08T23:54:54Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5067,7 +5117,7 @@
       "package": "115 un",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/21589918_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:07Z",
+      "observed_at": "2026-12-08T23:54:56Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5089,7 +5139,7 @@
       "package": "200 un",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20316359001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:08Z",
+      "observed_at": "2026-12-08T23:54:56Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5111,7 +5161,7 @@
       "package": "240 un",
       "source_url": "https://www.realcanadiansuperstore.ca/en/p/20299993_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:09Z",
+      "observed_at": "2026-12-08T23:54:57Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "superstore",
@@ -5133,7 +5183,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/20629679_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:09Z",
+      "observed_at": "2026-12-08T23:54:58Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5155,7 +5205,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/20629153_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:10Z",
+      "observed_at": "2026-12-08T23:54:58Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5177,7 +5227,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/20629494_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:11Z",
+      "observed_at": "2026-12-08T23:54:59Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5199,7 +5249,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/20629219_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:11Z",
+      "observed_at": "2026-12-08T23:55:00Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5221,7 +5271,7 @@
       "package": "500 g",
       "source_url": "https://www.nofrills.ca/en/p/21096445_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:12Z",
+      "observed_at": "2026-12-08T23:55:00Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5243,7 +5293,7 @@
       "package": "3 L",
       "source_url": "https://www.nofrills.ca/en/p/20103390_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:12Z",
+      "observed_at": "2026-12-08T23:55:01Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5265,7 +5315,7 @@
       "package": "1 kg",
       "source_url": "https://www.nofrills.ca/en/p/20296985001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:13Z",
+      "observed_at": "2026-12-08T23:55:02Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5287,7 +5337,7 @@
       "package": "1.75 L",
       "source_url": "https://www.nofrills.ca/en/p/21037796_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:14Z",
+      "observed_at": "2026-12-08T23:55:03Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5309,7 +5359,7 @@
       "package": "570 g",
       "source_url": "https://www.nofrills.ca/en/p/21103499_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:14Z",
+      "observed_at": "2026-12-08T23:55:03Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5331,7 +5381,7 @@
       "package": "960 mL",
       "source_url": "https://www.nofrills.ca/en/p/20336722005_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:15Z",
+      "observed_at": "2026-12-08T23:55:04Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5353,7 +5403,7 @@
       "package": "750 g",
       "source_url": "https://www.nofrills.ca/en/p/20105105_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:16Z",
+      "observed_at": "2026-12-08T23:55:05Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5375,7 +5425,7 @@
       "package": "3 lb",
       "source_url": "https://www.nofrills.ca/en/p/20811994001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:16Z",
+      "observed_at": "2026-12-08T23:55:05Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5397,7 +5447,7 @@
       "package": "3 lb",
       "source_url": "https://www.nofrills.ca/en/p/20600927001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:17Z",
+      "observed_at": "2026-12-08T23:55:06Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5419,7 +5469,7 @@
       "package": "5 lb",
       "source_url": "https://www.nofrills.ca/en/p/20616206001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:17Z",
+      "observed_at": "2026-12-08T23:55:07Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5441,7 +5491,7 @@
       "package": "3 lb",
       "source_url": "https://www.nofrills.ca/en/p/20162945001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:18Z",
+      "observed_at": "2026-12-08T23:55:08Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5463,7 +5513,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/21173924_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:20Z",
+      "observed_at": "2026-12-08T23:55:10Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5485,7 +5535,7 @@
       "package": "1.75 L",
       "source_url": "https://www.nofrills.ca/en/p/21517729_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:21Z",
+      "observed_at": "2026-12-08T23:55:11Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5507,7 +5557,7 @@
       "package": "2.25 kg",
       "source_url": "https://www.nofrills.ca/en/p/20923840_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:21Z",
+      "observed_at": "2026-12-08T23:55:11Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5529,7 +5579,7 @@
       "package": "375 g",
       "source_url": "https://www.nofrills.ca/en/p/20744485_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:22Z",
+      "observed_at": "2026-12-08T23:55:12Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5551,7 +5601,7 @@
       "package": "450 g",
       "source_url": "https://www.nofrills.ca/en/p/20744484_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:23Z",
+      "observed_at": "2026-12-08T23:55:13Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5573,7 +5623,7 @@
       "package": "4 L",
       "source_url": "https://www.nofrills.ca/en/p/20047439_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:23Z",
+      "observed_at": "2026-12-08T23:55:14Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5595,7 +5645,7 @@
       "package": "1.75 L",
       "source_url": "https://www.nofrills.ca/en/p/21586376_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:24Z",
+      "observed_at": "2026-12-08T23:55:14Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5617,7 +5667,7 @@
       "package": "1 kg",
       "source_url": "https://www.nofrills.ca/en/p/21518400_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:25Z",
+      "observed_at": "2026-12-08T23:55:15Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5639,7 +5689,7 @@
       "package": "700 g",
       "source_url": "https://www.nofrills.ca/en/p/20975873_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:25Z",
+      "observed_at": "2026-12-08T23:55:16Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5661,7 +5711,7 @@
       "package": "18 un",
       "source_url": "https://www.nofrills.ca/en/p/20814294001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:26Z",
+      "observed_at": "2026-12-08T23:55:17Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5683,7 +5733,7 @@
       "package": "750 g",
       "source_url": "https://www.nofrills.ca/en/p/20648048_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:26Z",
+      "observed_at": "2026-12-08T23:55:18Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5705,7 +5755,7 @@
       "package": "907 g",
       "source_url": "https://www.nofrills.ca/en/p/20772841_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:27Z",
+      "observed_at": "2026-12-08T23:55:18Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5727,7 +5777,7 @@
       "package": "1 bunch, average 1.15 kg",
       "source_url": "https://www.nofrills.ca/en/p/20175355001_KG",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:28Z",
+      "observed_at": "2026-12-08T23:55:19Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5749,7 +5799,7 @@
       "package": "2 kg",
       "source_url": "https://www.nofrills.ca/en/p/21378036_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:29Z",
+      "observed_at": "2026-12-08T23:55:20Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5771,7 +5821,7 @@
       "package": "675 g",
       "source_url": "https://www.nofrills.ca/en/p/21509877_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:30Z",
+      "observed_at": "2026-12-08T23:55:21Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5793,7 +5843,7 @@
       "package": "905 g",
       "source_url": "https://www.nofrills.ca/en/p/20175129_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:30Z",
+      "observed_at": "2026-12-08T23:55:21Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5815,7 +5865,7 @@
       "package": "454 g",
       "source_url": "https://www.nofrills.ca/en/p/20845786_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:31Z",
+      "observed_at": "2026-12-08T23:55:22Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5837,7 +5887,7 @@
       "package": "425 g",
       "source_url": "https://www.nofrills.ca/en/p/21128309_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:32Z",
+      "observed_at": "2026-12-08T23:55:23Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5859,7 +5909,7 @@
       "package": "1 kg",
       "source_url": "https://www.nofrills.ca/en/p/21291313_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:34Z",
+      "observed_at": "2026-12-08T23:55:25Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5881,7 +5931,7 @@
       "package": "907 g",
       "source_url": "https://www.nofrills.ca/en/p/21404746_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:34Z",
+      "observed_at": "2026-12-08T23:55:26Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5903,7 +5953,7 @@
       "package": "540 mL",
       "source_url": "https://www.nofrills.ca/en/p/20305136001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:35Z",
+      "observed_at": "2026-12-08T23:55:27Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5925,7 +5975,7 @@
       "package": "540 mL",
       "source_url": "https://www.nofrills.ca/en/p/20318942_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:38Z",
+      "observed_at": "2026-12-08T23:55:30Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5947,7 +5997,7 @@
       "package": "540 mL",
       "source_url": "https://www.nofrills.ca/en/p/20007312_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:38Z",
+      "observed_at": "2026-12-08T23:55:31Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5969,7 +6019,7 @@
       "package": "796 mL",
       "source_url": "https://www.nofrills.ca/en/p/20600787_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:40Z",
+      "observed_at": "2026-12-08T23:55:32Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -5991,7 +6041,7 @@
       "package": "369 mL",
       "source_url": "https://www.nofrills.ca/en/p/20056697_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:40Z",
+      "observed_at": "2026-12-08T23:55:33Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6013,7 +6063,7 @@
       "package": "454 g",
       "source_url": "https://www.nofrills.ca/en/p/21741871_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:41Z",
+      "observed_at": "2026-12-08T23:55:35Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6035,7 +6085,7 @@
       "package": "1 head, average 1.68 kg",
       "source_url": "https://www.nofrills.ca/en/p/20793034001_KG",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:42Z",
+      "observed_at": "2026-12-08T23:55:36Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6057,7 +6107,7 @@
       "package": "2 kg",
       "source_url": "https://www.nofrills.ca/en/p/20069589_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:43Z",
+      "observed_at": "2026-12-08T23:55:36Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6079,7 +6129,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/20315613002_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:43Z",
+      "observed_at": "2026-12-08T23:55:37Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6101,7 +6151,7 @@
       "package": "450 g",
       "source_url": "https://www.nofrills.ca/en/p/20630492_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:44Z",
+      "observed_at": "2026-12-08T23:55:38Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6123,7 +6173,7 @@
       "package": "2.5 kg",
       "source_url": "https://www.nofrills.ca/en/p/20013256_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:45Z",
+      "observed_at": "2026-12-08T23:55:39Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6145,7 +6195,7 @@
       "package": "454 g",
       "source_url": "https://www.nofrills.ca/en/p/21474765_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:45Z",
+      "observed_at": "2026-12-08T23:55:39Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6167,7 +6217,7 @@
       "package": "3 L",
       "source_url": "https://www.nofrills.ca/en/p/20028656_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:46Z",
+      "observed_at": "2026-12-08T23:55:40Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6189,7 +6239,7 @@
       "package": "750 mL",
       "source_url": "https://www.nofrills.ca/en/p/20047715_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:46Z",
+      "observed_at": "2026-12-08T23:55:41Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6211,7 +6261,7 @@
       "package": "675 g",
       "source_url": "https://www.nofrills.ca/en/p/20664416_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:47Z",
+      "observed_at": "2026-12-08T23:55:41Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6233,7 +6283,7 @@
       "package": "170 g",
       "source_url": "https://www.nofrills.ca/en/p/20521648_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:48Z",
+      "observed_at": "2026-12-08T23:55:42Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6255,7 +6305,7 @@
       "package": "213 g",
       "source_url": "https://www.nofrills.ca/en/p/21314811_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:48Z",
+      "observed_at": "2026-12-08T23:55:43Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6277,7 +6327,7 @@
       "package": "900 g",
       "source_url": "https://www.nofrills.ca/en/p/21675509_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:49Z",
+      "observed_at": "2026-12-08T23:55:43Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6299,7 +6349,7 @@
       "package": "115 un",
       "source_url": "https://www.nofrills.ca/en/p/21589918_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:51Z",
+      "observed_at": "2026-12-08T23:55:46Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6321,7 +6371,7 @@
       "package": "200 un",
       "source_url": "https://www.nofrills.ca/en/p/20316359001_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:52Z",
+      "observed_at": "2026-12-08T23:55:47Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6343,7 +6393,7 @@
       "package": "240 un",
       "source_url": "https://www.nofrills.ca/en/p/20299993_EA",
       "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-08T02:47:53Z",
+      "observed_at": "2026-12-08T23:55:48Z",
       "fetched_at": "2026-12-08",
       "stale": false,
       "banner": "nofrills",
@@ -6351,44 +6401,6 @@
       "reference_store_name": "Chris & Tanya's No Frills",
       "reference_store_address": "680 O'Brien Rd, Renfrew, ON K7V 3S1",
       "reference_store_basis": "PC Express storefront defaultStoreId/masterStoreId"
-    },
-    {
-      "product_id": "064642098900",
-      "location_id": "metro-reference",
-      "regular": 24.99,
-      "promo": null,
-      "currency": "CAD",
-      "price_scope": "reference",
-      "price_basis": "package",
-      "package": "115 un",
-      "source_url": "https://www.metro.ca/en/online-grocery/aisles/pharmacy/vitamins-supplements-dietary-products/adult-multivitamins/complete-multivitamins-for-men/p/064642098900",
-      "observed_at": "2026-12-06T21:04:28Z",
-      "fetched_at": "2026-12-06",
-      "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
-    },
-    {
-      "product_id": "20602161_EA",
-      "location_id": "1033",
-      "regular": 3.89,
-      "promo": null,
-      "currency": "CAD",
-      "price_scope": "reference",
-      "channel": "pickup",
-      "price_kind": "effective",
-      "price_basis": "package",
-      "package": "2 kg",
-      "source_url": "https://www.realcanadiansuperstore.ca/en/p/20602161_EA",
-      "api_source_url": "https://api.pcexpress.ca/v1/agents/mcp",
-      "observed_at": "2026-12-06T21:04:37Z",
-      "fetched_at": "2026-12-06",
-      "stale": true,
-      "banner": "superstore",
-      "store_id": "1033",
-      "reference_store_name": "Real Canadian Superstore \u2014 Dufferin & Steeles",
-      "reference_store_address": "51 Gerry Fitzgerald Dr, Toronto, ON M3J 3N4",
-      "reference_store_basis": "PC Express storefront defaultStoreId/masterStoreId",
-      "retained_at": "2026-12-08T02:51:53Z"
     },
     {
       "product_id": "20767998001_EA",
@@ -6411,7 +6423,7 @@
       "reference_store_name": "Chris & Tanya's No Frills",
       "reference_store_address": "680 O'Brien Rd, Renfrew, ON K7V 3S1",
       "reference_store_basis": "PC Express storefront defaultStoreId/masterStoreId",
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059072054343",
@@ -6426,7 +6438,7 @@
       "observed_at": "2026-12-01T03:26:24Z",
       "fetched_at": "2026-12-01",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "055270846452",
@@ -6441,22 +6453,7 @@
       "observed_at": "2026-11-29T21:05:37Z",
       "fetched_at": "2026-11-29",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
-    },
-    {
-      "product_id": "062356507299",
-      "location_id": "metro-reference",
-      "regular": 5.49,
-      "promo": 3.49,
-      "currency": "CAD",
-      "price_scope": "reference",
-      "price_basis": "package",
-      "package": "907 g",
-      "source_url": "https://www.metro.ca/en/online-grocery/aisles/pantry/pasta-rice-beans/dried-beans/large-green-lentils/p/062356507299",
-      "observed_at": "2026-11-27T21:49:08Z",
-      "fetched_at": "2026-11-27",
-      "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356510411",
@@ -6471,7 +6468,7 @@
       "observed_at": "2026-11-27T21:49:08Z",
       "fetched_at": "2026-11-27",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "064777115497",
@@ -6486,7 +6483,7 @@
       "observed_at": "2026-11-27T21:49:11Z",
       "fetched_at": "2026-11-27",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000204673258",
@@ -6503,7 +6500,7 @@
       "observed_at": "2026-11-27T21:54:40Z",
       "fetched_at": "2026-11-27",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "215008",
@@ -6518,7 +6515,7 @@
       "observed_at": "2026-11-24T00:31:01Z",
       "fetched_at": "2026-11-24",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "226105",
@@ -6533,7 +6530,7 @@
       "observed_at": "2026-11-24T00:31:01Z",
       "fetched_at": "2026-11-24",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10275901",
@@ -6550,7 +6547,7 @@
       "observed_at": "2026-11-21T20:01:49Z",
       "fetched_at": "2026-11-21",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000195340329",
@@ -6567,7 +6564,7 @@
       "observed_at": "2026-11-19T21:09:05Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "577OATLSOV6G",
@@ -6584,7 +6581,7 @@
       "observed_at": "2026-11-19T21:09:09Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10219785",
@@ -6601,7 +6598,7 @@
       "observed_at": "2026-11-19T21:09:13Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "79B8HJXTEAPZ",
@@ -6618,7 +6615,7 @@
       "observed_at": "2026-11-19T21:09:17Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000199928409",
@@ -6635,7 +6632,7 @@
       "observed_at": "2026-11-19T21:09:21Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "2ADJVX8MAQ1Q",
@@ -6652,7 +6649,7 @@
       "observed_at": "2026-11-19T21:09:25Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197296357",
@@ -6669,7 +6666,7 @@
       "observed_at": "2026-11-19T21:09:29Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000202304645",
@@ -6686,7 +6683,7 @@
       "observed_at": "2026-11-19T21:09:33Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10052944",
@@ -6703,7 +6700,7 @@
       "observed_at": "2026-11-19T21:09:37Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196889061",
@@ -6720,7 +6717,7 @@
       "observed_at": "2026-11-19T21:09:41Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000195573999",
@@ -6737,7 +6734,7 @@
       "observed_at": "2026-11-19T21:09:45Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "875806",
@@ -6754,7 +6751,7 @@
       "observed_at": "2026-11-19T21:09:49Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000205667837",
@@ -6771,7 +6768,7 @@
       "observed_at": "2026-11-19T21:09:53Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197346282",
@@ -6788,7 +6785,7 @@
       "observed_at": "2026-11-19T21:09:57Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10160213",
@@ -6805,7 +6802,7 @@
       "observed_at": "2026-11-19T21:10:01Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "40BRV9VQC1J8",
@@ -6822,7 +6819,7 @@
       "observed_at": "2026-11-19T21:10:05Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000206630673",
@@ -6839,7 +6836,7 @@
       "observed_at": "2026-11-19T21:10:09Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197838147",
@@ -6856,7 +6853,7 @@
       "observed_at": "2026-11-19T21:10:14Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000203586570",
@@ -6873,7 +6870,7 @@
       "observed_at": "2026-11-19T21:10:17Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000198309628",
@@ -6890,7 +6887,7 @@
       "observed_at": "2026-11-19T21:10:21Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6K0OY49DRN6Q",
@@ -6907,7 +6904,7 @@
       "observed_at": "2026-11-19T21:10:25Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "153ONI82CT9H",
@@ -6924,7 +6921,7 @@
       "observed_at": "2026-11-19T21:10:29Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "5YZB6GSU5PXI",
@@ -6941,7 +6938,7 @@
       "observed_at": "2026-11-19T21:10:33Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000201818997",
@@ -6958,7 +6955,7 @@
       "observed_at": "2026-11-19T21:10:37Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197455596",
@@ -6975,7 +6972,7 @@
       "observed_at": "2026-11-19T21:10:42Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196181058",
@@ -6992,7 +6989,7 @@
       "observed_at": "2026-11-19T21:10:46Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "5KUJ7DH3MVJ6",
@@ -7009,7 +7006,7 @@
       "observed_at": "2026-11-19T21:10:49Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196181061",
@@ -7026,7 +7023,7 @@
       "observed_at": "2026-11-19T21:10:53Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "77IYZTTA2NVR",
@@ -7043,7 +7040,7 @@
       "observed_at": "2026-11-19T21:10:57Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196181064",
@@ -7060,7 +7057,7 @@
       "observed_at": "2026-11-19T21:11:01Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10275057",
@@ -7077,7 +7074,7 @@
       "observed_at": "2026-11-19T21:11:05Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10287646",
@@ -7094,7 +7091,7 @@
       "observed_at": "2026-11-19T21:11:09Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000202410975",
@@ -7111,7 +7108,7 @@
       "observed_at": "2026-11-19T21:11:13Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10275226",
@@ -7128,7 +7125,7 @@
       "observed_at": "2026-11-19T21:11:18Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10303924",
@@ -7145,7 +7142,7 @@
       "observed_at": "2026-11-19T21:11:21Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000188762632",
@@ -7162,7 +7159,7 @@
       "observed_at": "2026-11-19T21:11:25Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10275085",
@@ -7179,7 +7176,7 @@
       "observed_at": "2026-11-19T21:11:29Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000198574809",
@@ -7196,7 +7193,7 @@
       "observed_at": "2026-11-19T21:11:34Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000199909713",
@@ -7213,7 +7210,7 @@
       "observed_at": "2026-11-19T21:11:37Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196642634",
@@ -7230,7 +7227,7 @@
       "observed_at": "2026-11-19T21:11:41Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000191272109",
@@ -7247,7 +7244,7 @@
       "observed_at": "2026-11-19T21:11:45Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197111438",
@@ -7264,7 +7261,7 @@
       "observed_at": "2026-11-19T21:11:49Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197111435",
@@ -7281,7 +7278,7 @@
       "observed_at": "2026-11-19T21:11:54Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196075655",
@@ -7298,7 +7295,7 @@
       "observed_at": "2026-11-19T21:11:57Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "2SKX03FD25M1",
@@ -7315,7 +7312,7 @@
       "observed_at": "2026-11-19T21:12:01Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "2QV9LGU46RLX",
@@ -7332,7 +7329,7 @@
       "observed_at": "2026-11-19T21:12:05Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196181091",
@@ -7349,7 +7346,7 @@
       "observed_at": "2026-11-19T21:12:10Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196138271",
@@ -7366,7 +7363,7 @@
       "observed_at": "2026-11-19T21:12:13Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000197066027",
@@ -7383,7 +7380,7 @@
       "observed_at": "2026-11-19T21:12:17Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000194100244",
@@ -7400,7 +7397,7 @@
       "observed_at": "2026-11-19T21:12:21Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000202595280",
@@ -7417,7 +7414,7 @@
       "observed_at": "2026-11-19T21:12:25Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "3JHCFYRKQ9CI",
@@ -7434,7 +7431,7 @@
       "observed_at": "2026-11-19T21:12:29Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "876804",
@@ -7451,7 +7448,7 @@
       "observed_at": "2026-11-19T21:12:33Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10182520",
@@ -7468,7 +7465,7 @@
       "observed_at": "2026-11-19T21:12:41Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "10187281",
@@ -7485,7 +7482,7 @@
       "observed_at": "2026-11-19T21:12:45Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000196572109",
@@ -7502,7 +7499,7 @@
       "observed_at": "2026-11-19T21:12:49Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "6000202751581",
@@ -7519,7 +7516,7 @@
       "observed_at": "2026-11-19T21:12:53Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "7KA07BSLFKP3",
@@ -7536,7 +7533,7 @@
       "observed_at": "2026-11-19T21:13:01Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "1VII03UUO5DL",
@@ -7553,7 +7550,7 @@
       "observed_at": "2026-11-19T21:13:05Z",
       "fetched_at": "2026-11-19",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "21504776_EA",
@@ -7576,7 +7573,7 @@
       "reference_store_name": "Chris & Tanya's No Frills",
       "reference_store_address": "680 O'Brien Rd, Renfrew, ON K7V 3S1",
       "reference_store_basis": "PC Express storefront defaultStoreId/masterStoreId",
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749887113",
@@ -7591,7 +7588,7 @@
       "observed_at": "2026-10-23T13:07:24Z",
       "fetched_at": "2026-10-23",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749902403",
@@ -7606,7 +7603,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "770795131257",
@@ -7621,7 +7618,7 @@
       "observed_at": "2026-08-09T03:48:57Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749916387",
@@ -7636,7 +7633,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749893084",
@@ -7651,7 +7648,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749892582",
@@ -7666,7 +7663,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "058496464684",
@@ -7681,7 +7678,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356505578",
@@ -7696,7 +7693,7 @@
       "observed_at": "2026-08-09T03:48:57Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "818158012505",
@@ -7711,7 +7708,7 @@
       "observed_at": "2026-08-09T03:48:58Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749887199",
@@ -7726,7 +7723,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "065633134652",
@@ -7741,7 +7738,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356507299",
@@ -7756,7 +7753,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749998543",
@@ -7771,7 +7768,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356506513",
@@ -7786,7 +7783,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749998574",
@@ -7801,7 +7798,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749998536",
@@ -7816,7 +7813,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356510411",
@@ -7831,7 +7828,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749929981",
@@ -7846,7 +7843,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356506360",
@@ -7861,7 +7858,7 @@
       "observed_at": "2026-08-09T03:48:58Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "057864001445",
@@ -7876,7 +7873,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062356545116",
@@ -7891,7 +7888,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749894449",
@@ -7906,7 +7903,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "039978333308",
@@ -7921,7 +7918,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749979443",
@@ -7936,7 +7933,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "055300111093",
@@ -7951,7 +7948,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749984225",
@@ -7966,7 +7963,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749969468",
@@ -7981,7 +7978,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749977951",
@@ -7996,7 +7993,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749896078",
@@ -8011,7 +8008,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "234960",
@@ -8026,7 +8023,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "222236",
@@ -8041,7 +8038,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "215800",
@@ -8056,7 +8053,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "201021",
@@ -8071,7 +8068,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "203003",
@@ -8086,7 +8083,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749931915",
@@ -8101,7 +8098,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062273551900",
@@ -8116,7 +8113,7 @@
       "observed_at": "2026-08-09T03:48:59Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "061362401003",
@@ -8131,7 +8128,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "055270853221",
@@ -8146,7 +8143,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "226105",
@@ -8161,7 +8158,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749974721",
@@ -8176,7 +8173,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749973335",
@@ -8191,7 +8188,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749887465",
@@ -8206,7 +8203,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "4069",
@@ -8221,7 +8218,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749887700",
@@ -8236,7 +8233,7 @@
       "observed_at": "2026-08-09T03:48:59Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749893435",
@@ -8251,7 +8248,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749992183",
@@ -8266,7 +8263,7 @@
       "observed_at": "2026-08-09T03:48:59Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749875950",
@@ -8281,7 +8278,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "067311018339",
@@ -8296,7 +8293,7 @@
       "observed_at": "2026-08-09T03:49:00Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "041143029435",
@@ -8311,7 +8308,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "025293600713",
@@ -8326,7 +8323,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "626027087819",
@@ -8341,7 +8338,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "626027811025",
@@ -8356,7 +8353,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749917667",
@@ -8371,7 +8368,7 @@
       "observed_at": "2026-08-09T03:49:00Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749888806",
@@ -8386,7 +8383,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749888769",
@@ -8401,7 +8398,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749948111",
@@ -8416,7 +8413,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "055270846452",
@@ -8431,7 +8428,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "063100199043",
@@ -8446,7 +8443,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "068932401234",
@@ -8461,7 +8458,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749887564",
@@ -8476,7 +8473,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059072050130",
@@ -8491,7 +8488,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749979078",
@@ -8506,7 +8503,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749897921",
@@ -8521,7 +8518,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749963237",
@@ -8536,7 +8533,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749963251",
@@ -8551,7 +8548,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749903363",
@@ -8566,7 +8563,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749950749",
@@ -8581,7 +8578,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059000014845",
@@ -8596,7 +8593,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "037297914475",
@@ -8611,7 +8608,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749881036",
@@ -8626,7 +8623,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059749887113",
@@ -8641,7 +8638,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062781068624",
@@ -8656,7 +8653,7 @@
       "observed_at": "2026-08-09T03:49:01Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "059072054084",
@@ -8671,7 +8668,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "068100084665",
@@ -8686,7 +8683,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "688054001794",
@@ -8701,7 +8698,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "062847210233",
@@ -8716,7 +8713,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "064642028235",
@@ -8731,7 +8728,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "064642052544",
@@ -8746,7 +8743,7 @@
       "observed_at": "2026-08-09T03:48:55Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "625273031867",
@@ -8761,7 +8758,7 @@
       "observed_at": "2026-08-09T03:49:01Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     },
     {
       "product_id": "064642079619",
@@ -8776,7 +8773,7 @@
       "observed_at": "2026-08-09T03:49:02Z",
       "fetched_at": "2026-08-09",
       "stale": true,
-      "retained_at": "2026-12-08T02:51:53Z"
+      "retained_at": "2026-12-08T23:59:48Z"
     }
   ],
   "missing": [
@@ -8955,12 +8952,6 @@
       "reason": "no price"
     },
     {
-      "product_id": "062356507299",
-      "name": "Cedar Phoenicia Large Green Lentils",
-      "location_id": "metro-reference",
-      "reason": "not returned"
-    },
-    {
       "product_id": "062356510411",
       "name": "Cedar Phoenicia Pinto Beans",
       "location_id": "metro-reference",
@@ -8999,12 +8990,6 @@
     {
       "product_id": "059749887113",
       "name": "Selection Buttermilk Pancake and Waffle Mix",
-      "location_id": "metro-reference",
-      "reason": "not returned"
-    },
-    {
-      "product_id": "064642098900",
-      "name": "Jamieson 100% Complete Multivitamin for Men",
       "location_id": "metro-reference",
       "reason": "not returned"
     },
@@ -9549,12 +9534,6 @@
       "reason": "reference request failed: foodbasics reference request failed: HTTP Error 403: Forbidden"
     },
     {
-      "product_id": "20602161_EA",
-      "name": "Grace Cornmeal",
-      "location_id": "1033",
-      "reason": "exact LIAM not returned"
-    },
-    {
       "product_id": "21504776_EA",
       "name": "No Name Whole Kernel Corn",
       "location_id": "1033",
@@ -10018,20 +9997,20 @@
     }
   ],
   "fx": {
-    "updated": "2026-12-08T02:51:53Z",
+    "updated": "2026-12-08T23:59:48Z",
     "rates": {
       "USD": {
         "currency": "USD",
         "to_usd": 1.0,
-        "as_of": "2026-12-07",
+        "as_of": "2026-12-08",
         "source": "bank_of_canada_valet",
         "source_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
       },
       "CAD": {
         "currency": "CAD",
-        "to_usd": 0.7022965095863474,
-        "as_of": "2026-12-07",
-        "observed_at": "2026-12-08T02:51:53Z",
+        "to_usd": 0.7014590347923682,
+        "as_of": "2026-12-08",
+        "observed_at": "2026-12-08T23:59:48Z",
         "source": "bank_of_canada_valet",
         "source_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
       }
