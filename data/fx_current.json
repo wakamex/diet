@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-08T23:59:48Z",
+  "updated": "2026-12-10T03:59:15Z",
   "rates": {
     "USD": {
       "currency": "USD",
       "to_usd": 1.0,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "bank_of_canada_valet",
       "source_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
     },
     "CAD": {
       "currency": "CAD",
-      "to_usd": 0.7014590347923682,
-      "as_of": "2026-12-08",
-      "observed_at": "2026-12-08T23:59:48Z",
+      "to_usd": 0.6998880179171332,
+      "as_of": "2026-12-09",
+      "observed_at": "2026-12-10T03:59:15Z",
       "source": "bank_of_canada_valet",
       "source_url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1"
     }
